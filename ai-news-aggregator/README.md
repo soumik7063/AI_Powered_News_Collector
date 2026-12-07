@@ -407,9 +407,3 @@ Jalpaiguri Government Engineering College
 - GitHub: [@soumik7063](https://github.com/soumik7063)
 
 ---
-
-## 📄 License
-
-This project is developed for educational and personal learning purposes.
-
-Add an appropriate open-source license before distributing or reusing the project.
